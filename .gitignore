@@ -57,3 +57,4 @@ callgrind.out.*
 confdefs.h
 conftest.c
 conftest.err
+.DS_Store
