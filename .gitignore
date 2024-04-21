@@ -54,3 +54,6 @@ callgrind.out.*
 
 # Language Servers
 /.cache/clangd/
+confdefs.h
+conftest.c
+conftest.err
